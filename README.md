@@ -19,6 +19,5 @@
 
 ## リンク
 
-- pygame版: https://ynolen317.github.io/name-heroes/
 - Web版: https://ynolen317.github.io/name-heroes-web/
 - 制作者X: https://x.com/pacohman
